@@ -33,26 +33,11 @@ window.ORDER_DATA = {
     "cost": 375800
    }
   ],
-  "钛7": [
-   {
-    "model": "135KM两驱Pro版",
-    "guide": 179800,
-    "cost": 171300
-   },
+  "钛7DM": [
    {
     "model": "200KM两驱Max版",
     "guide": 189800,
     "cost": 180700
-   },
-   {
-    "model": "190KM四驱Max版",
-    "guide": 206800,
-    "cost": 196800
-   },
-   {
-    "model": "190KM四驱Ultra版",
-    "guide": 219800,
-    "cost": 209100
    },
    {
     "model": "315KM两驱Max版",
@@ -232,7 +217,7 @@ window.ORDER_DATA = {
  },
  "carOrder": [
   "豹8",
-  "钛7",
+  "钛7DM",
   "钛3闪充版",
   "钛7闪充版",
   "豹5长续航版",
@@ -288,7 +273,7 @@ window.ORDER_DATA = {
     "buy": 3080
    }
   ],
-  "钛7": [
+  "钛7DM": [
    {
     "name": "双层脚垫_钛7",
     "buy": 301.7
@@ -584,7 +569,7 @@ window.ORDER_DATA = {
     "premium": 0
    }
   ],
-  "钛7": [
+  "钛7DM": [
    {
     "name": "山水绿",
     "premium": 0
@@ -832,7 +817,7 @@ window.ORDER_DATA = {
     "premium": 0
    }
   ],
-  "钛7": [
+  "钛7DM": [
    {
     "name": "雪隐灰",
     "premium": 0
@@ -950,7 +935,7 @@ window.ORDER_DATA = {
    "sell": 746,
    "cost": 183.1
   },
-  "钛7": {
+  "钛7DM": {
    "sell": 663,
    "cost": 105
   },
@@ -1046,7 +1031,7 @@ window.ORDER_DATA = {
    "insBonus": 700,
    "limit": 10000
   },
-  "钛7": {
+  "钛7DM": {
    "insBonus": 500,
    "limit": 3000
   },
