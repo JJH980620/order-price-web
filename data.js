@@ -213,6 +213,33 @@ window.ORDER_DATA = {
     "guide": 239900,
     "cost": 228105
    }
+  ],
+  "钛9": [
+   {
+    "model": "四驱Max",
+    "guide": 279900,
+    "cost": 271300
+   },
+   {
+    "model": "四驱Ultra",
+    "guide": 299900,
+    "cost": 286300
+   },
+   {
+    "model": "折叠智仓版",
+    "guide": 329900,
+    "cost": 313300
+   },
+   {
+    "model": "四驱Ultra+尊享选装包",
+    "guide": 309900,
+    "cost": 294300
+   },
+   {
+    "model": "四驱Ultra+尊享选装包+双拼漆色",
+    "guide": 315900,
+    "cost": 299300
+   }
   ]
  },
  "carOrder": [
@@ -224,7 +251,8 @@ window.ORDER_DATA = {
   "豹5闪充版",
   "豹8闪充版",
   "方程S",
-  "方程S GT"
+  "方程S GT",
+  "钛9"
  ],
  "jingpin": {
   "豹8": [
@@ -548,7 +576,8 @@ window.ORDER_DATA = {
     "name": "后备箱垫_S GT",
     "buy": 89
    }
-  ]
+  ],
+  "钛9": []
  },
  "colors": {
   "豹8": [
@@ -800,7 +829,8 @@ window.ORDER_DATA = {
     "premium": 0,
     "cost": 0
    }
-  ]
+  ],
+  "钛9": []
  },
  "interiors": {
   "豹8": [
@@ -928,7 +958,8 @@ window.ORDER_DATA = {
     "name": "紫黑双拼",
     "premium": 0
    }
-  ]
+  ],
+  "钛9": []
  },
  "maintain": {
   "豹8": {
@@ -964,6 +995,10 @@ window.ORDER_DATA = {
    "cost": 0
   },
   "方程S GT": {
+   "sell": 0,
+   "cost": 0
+  },
+  "钛9": {
    "sell": 0,
    "cost": 0
   }
@@ -1061,6 +1096,10 @@ window.ORDER_DATA = {
   },
   "方程S GT": {
    "insBonus": 500,
+   "limit": 0
+  },
+  "钛9": {
+   "insBonus": 0,
    "limit": 0
   }
  },
