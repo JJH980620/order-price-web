@@ -862,6 +862,21 @@ window.ORDER_DATA = {
     "name": "赤云红",
     "premium": 6000,
     "cost": 5000
+   },
+   {
+    "name": "陨石黑",
+    "premium": 0,
+    "cost": 0
+   },
+   {
+    "name": "流光金",
+    "premium": 0,
+    "cost": 0
+   },
+   {
+    "name": "寰宇银",
+    "premium": 0,
+    "cost": 0
    }
   ]
  },
