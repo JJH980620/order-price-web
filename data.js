@@ -577,7 +577,24 @@ window.ORDER_DATA = {
     "buy": 89
    }
   ],
-  "钛9": []
+  "钛9": [
+   {
+    "name": "双层脚垫_钛9",
+    "buy": 399
+   },
+   {
+    "name": "电池包下护板_大唐DM/钛9",
+    "buy": 520
+   },
+   {
+    "name": "发动机下护板钛9",
+    "buy": 240
+   },
+   {
+    "name": "后备箱垫 钛9",
+    "buy": 90
+   }
+  ]
  },
  "colors": {
   "豹8": [
@@ -830,7 +847,23 @@ window.ORDER_DATA = {
     "cost": 0
    }
   ],
-  "钛9": []
+  "钛9": [
+   {
+    "name": "星辉金",
+    "premium": 6000,
+    "cost": 5000
+   },
+   {
+    "name": "深空蓝",
+    "premium": 6000,
+    "cost": 5000
+   },
+   {
+    "name": "赤云红",
+    "premium": 6000,
+    "cost": 5000
+   }
+  ]
  },
  "interiors": {
   "豹8": [
@@ -959,7 +992,20 @@ window.ORDER_DATA = {
     "premium": 0
    }
   ],
-  "钛9": []
+  "钛9": [
+   {
+    "name": "白棕双拼",
+    "premium": 0
+   },
+   {
+    "name": "灰黑双拼",
+    "premium": 0
+   },
+   {
+    "name": "红黑双拼",
+    "premium": 0
+   }
+  ]
  },
  "maintain": {
   "豹8": {
@@ -999,8 +1045,8 @@ window.ORDER_DATA = {
    "cost": 0
   },
   "钛9": {
-   "sell": 0,
-   "cost": 0
+   "sell": 520,
+   "cost": 150
   }
  },
  "banks": [
@@ -1035,10 +1081,6 @@ window.ORDER_DATA = {
   {
    "bank": "兴业银行",
    "rate": 0.04
-  },
-  {
-   "bank": "奇瑞金融",
-   "rate": 0.045
   },
   {
    "bank": "平安银行",
@@ -1099,7 +1141,7 @@ window.ORDER_DATA = {
    "limit": 0
   },
   "钛9": {
-   "insBonus": 0,
+   "insBonus": 600,
    "limit": 0
   }
  },
